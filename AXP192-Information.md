@@ -12,7 +12,7 @@
 | 25      | DC-DC2 Voltage slope parameter setting register                    | R/W | 00H               |
 | 26      | [DC-DC1 Voltage setting register][9]                               | R/W | 68H               |
 | 27      | DC-DC3 Voltage setting register                                    | R/W | 48H               |
-| 28      | LDO2/3 Voltage setting register                                    | R/W | CFH               |
+| 28      | LDO2/3 Voltage setting register[11]                                | R/W | CFH               |
 | 30      | VBUS-IPSOUT Path setting register                                  | R/W | 60H               |
 | 31      | V OFF Shutdown Voltage setting register                            | R/W | X3H               |
 | 32      | Shutdown, battery detection,CHGLED Control register                | R/W | 46H               |
@@ -121,4 +121,4 @@
 [4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-06-to-0BH:-Data-buffer-register-0-to-5
 [6]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-12H:-Power-output-control
 [9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-26H:-DC-DC1-Output-Voltage-Setting
-
+[11]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-28H:-LDO2-3-Output-Voltage-Setting
