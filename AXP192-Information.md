@@ -10,7 +10,7 @@
 | 12      | DC-DC1/3 & LDO2/3 Switch control register                          | R/W | XFh               |
 | 23      | DC-DC2 Voltage setting register                                    | R/W | 16H               |
 | 25      | DC-DC2 Voltage slope parameter setting register                    | R/W | 00H               |
-| 26      | [DC-DC1 Voltage setting register][1]                               | R/W | 68H               |
+| 26      | [DC-DC1 Voltage setting register][26]                              | R/W | 68H               |
 | 27      | DC-DC3 Voltage setting register                                    | R/W | 48H               |
 | 28      | LDO2/3 Voltage setting register                                    | R/W | CFH               |
 | 30      | VBUS-IPSOUT Path setting register                                  | R/W | 60H               |
@@ -118,7 +118,7 @@
 | B7      | Battery discharge coulomb counter data register[7:0]               | R/W | 00H               |
 | B8      | Coulomb control register                                           | R/W | 00H               |
 
-[1]: (REG 26H: DC DC1 Output Voltage Setting)
+[26]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-26H:-DC-DC1-Output-Voltage-Setting
 
 ## REG 06-0BH: Data buffer register 0 - 5
 Note: As long as an external power source, battery or backup battery exists, this data will always be saved and will not be affected by power on / off.
