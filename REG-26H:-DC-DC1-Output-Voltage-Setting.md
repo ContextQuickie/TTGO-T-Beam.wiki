@@ -1,4 +1,5 @@
 Default Value : 68H
+
 | Bit     | Description                                                        | R/W | Default Value     |
 |---------|--------------------------------------------------------------------|-----|-------------------|
 | 7       | Reserved, unchangeable                                             |     |                   |
