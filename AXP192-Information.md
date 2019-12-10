@@ -120,8 +120,3 @@
 
 [26]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-26H:-DC-DC1-Output-Voltage-Setting
 
-## REG 06-0BH: Data buffer register 0 - 5
-Note: As long as an external power source, battery or backup battery exists, this data will always be saved and will not be affected by power on / off.
-
-The default value is  F0/0F/00/FF/00/00H.
-
