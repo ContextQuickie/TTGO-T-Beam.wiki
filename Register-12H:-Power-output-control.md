@@ -10,3 +10,5 @@ Default Value : XXH
 | 2       | LDO2  Switch Control; 0: Off, 1: On                                | RW  | X                 |
 | 1       | DC-DC3  Switch Control; 0: Off, 1: On                              | RW  | X                 |
 | 0       | DC-DC1  Switch Control; 0: Off, 1: On                              | RW  | X                 |
+
+Note: REG12H bits 6/4 correspond to REG10H bits 2/0.
