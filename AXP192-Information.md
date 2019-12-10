@@ -120,5 +120,5 @@
 
 [4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-06-to-0BH:-Data-buffer-register-0-to-5
 [6]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-12H:-Power-output-control
-[9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-26H:-DC-DC1-Output-Voltage-Setting
+[9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-26H:-DC-DC1-Output-Voltage-Setting
 
