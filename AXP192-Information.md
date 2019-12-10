@@ -7,7 +7,7 @@
 | 04      | OTG VBUS Status Register                                           |  R  |                   |
 | 06-0B   | [Data buffer register 0 - 5][4]                                    | R/W | F0/0F/00/FF/00/00 |
 | 10      | EXTEN & DC-DC2 Switch control register                             | R/W | X5h               |
-| 12      | DC-DC1/3 & LDO2/3 Switch control register                          | R/W | XFh               |
+| 12      | [DC-DC1/3 & LDO2/3 Switch control register][6]                     | R/W | XFh               |
 | 23      | DC-DC2 Voltage setting register                                    | R/W | 16H               |
 | 25      | DC-DC2 Voltage slope parameter setting register                    | R/W | 00H               |
 | 26      | [DC-DC1 Voltage setting register][9]                               | R/W | 68H               |
@@ -119,5 +119,6 @@
 | B8      | Coulomb control register                                           | R/W | 00H               |
 
 [4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-06-to-0BH:-Data-buffer-register-0-to-5
+[6]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-12H:-Power-output-control
 [9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-26H:-DC-DC1-Output-Voltage-Setting
 
