@@ -5,12 +5,12 @@
 | 00      | Power Status Register                                              |  R  |                   |
 | 01      | Power Mode / Charge Status Register                                |  R  |                   |
 | 04      | OTG VBUS Status Register                                           |  R  |                   |
-| 06-0B   | Data buffer register 0 - 5                                         | R/W | F0/0F/00/FF/00/00 |
+| 06-0B   | Data buffer register 0 - 5[4]                                      | R/W | F0/0F/00/FF/00/00 |
 | 10      | EXTEN & DC-DC2 Switch control register                             | R/W | X5h               |
 | 12      | DC-DC1/3 & LDO2/3 Switch control register                          | R/W | XFh               |
 | 23      | DC-DC2 Voltage setting register                                    | R/W | 16H               |
 | 25      | DC-DC2 Voltage slope parameter setting register                    | R/W | 00H               |
-| 26      | [DC-DC1 Voltage setting register][26]                              | R/W | 68H               |
+| 26      | [DC-DC1 Voltage setting register][9]                               | R/W | 68H               |
 | 27      | DC-DC3 Voltage setting register                                    | R/W | 48H               |
 | 28      | LDO2/3 Voltage setting register                                    | R/W | CFH               |
 | 30      | VBUS-IPSOUT Path setting register                                  | R/W | 60H               |
@@ -118,5 +118,6 @@
 | B7      | Battery discharge coulomb counter data register[7:0]               | R/W | 00H               |
 | B8      | Coulomb control register                                           | R/W | 00H               |
 
-[26]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-26H:-DC-DC1-Output-Voltage-Setting
+[4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-06-to-0BH:-Data-buffer-register-0-to-5
+[9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-26H:-DC-DC1-Output-Voltage-Setting
 
