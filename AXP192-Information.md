@@ -118,7 +118,7 @@
 | B7      | Battery discharge coulomb counter data register[7:0]               | R/W | 00H               |
 | B8      | Coulomb control register                                           | R/W | 00H               |
 
-[4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-06-to-0BH:-Data-buffer-register-0-to-5
+[4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-06-to-0BH:-Data-buffer-register-0-to-5
 [6]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-12H:-Power-output-control
 [9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-26H:-DC-DC1-Output-Voltage-Setting
 
