@@ -57,6 +57,67 @@
 | 9D      | PWM2 Duty Cycle Setting Register 2                                 | R/W | 0BH               |
 | 9E      | N_RSTO (GPIO5)  Control Register                                   | R/W | 20H               |
 
+### Group 3, interrupt control
+| Address | Description                                                        | R/W | Default Value     |
+|---------|--------------------------------------------------------------------|-----|-------------------|
+| 40      | IRQ Enable Control Register 1                                      | R/W | D8H               |
+| 41      | IRQ Enable Control Register 2                                      | R/W | FFH               |
+| 42      | IRQ Enable Control Register 3                                      | R/W | 3BH               |
+| 43      | IRQ Enable Control Register 4                                      | R/W | C1H               |
+| 4A      | IRQ Enable Control Register 5                                      | R/W | 00H               |
+| 44      | IRQ Status Register 1                                              | R/W | 00H               |
+| 45      | IRQ Status Register 2                                              | R/W | 00H               |
+| 46      | IRQ Status Register 3                                              | R/W | 00H               |
+| 47      | IRQ Status Register 4                                              | R/W | 00H               |
+| 4D      | IRQ Status Register 5                                              | R/W | 00H               |
+
+### Group 4, ADC data class
+| Address | Description                                                        | R/W | Default Value     |
+|---------|--------------------------------------------------------------------|-----|-------------------|
+| 56      | ACIN Voltage ADC Data High 8 Bit                                   | R   |                   |
+| 57      | ACIN Voltage ADC Data Low 4 Bit                                    | R   |                   |
+| 58      | ACIN Current ADC Data High 8 Bit                                   | R   |                   |
+| 59      | ACIN Current ADC Data Low 4 Bit                                    | R   |                   |
+| 5A      | VBUS Voltage ADC Data High 8 Bit                                   | R   |                   |
+| 5B      | VBUS Voltage ADC Data Low 4 Bit                                    | R   |                   |
+| 5C      | VBUS Current ADC Data High 8 Bit                                   | R   |                   |
+| 5D      | VBUS Current ADC Data Low 4 Bit                                    | R   |                   |
+| 5E      | AXP192 Internal Temperature Monitoring ADC Data High 8 Bit         | R   |                   |
+| 5F      | AXP192 Internal Temperature Monitoring ADC Data Low 4 Bit          | R   |                   |
+| 62      | TS Entry ADC Data High 8 Bit, Monitor battery temperature default  | R   |                   |
+| 63      | TS Entry ADC Data Low 4 Bit, Monitor battery temperature default   | R   |                   |
+| 64      | GPIO0 Voltage ADC Data High 8 Bit                                  | R   |                   |
+| 65      | GPIO0 Voltage ADC Data Low 4 Bit                                   | R   |                   |
+| 66      | GPIO1 Voltage ADC Data High 8 Bit                                  | R   |                   |
+| 67      | GPIO1 Voltage ADC Data Low 4 Bit                                   | R   |                   |
+| 68      | GPIO2 Voltage ADC Data High 8 Bit                                  | R   |                   |
+| 69      | GPIO2 Voltage ADC Data Low 4 Bit                                   | R   |                   |
+| 6A      | GPIO3 Voltage ADC Data High 8 Bit                                  | R   |                   |
+| 6B      | GPIO3 Voltage ADC Data Low 4 Bit                                   | R   |                   |
+| 70      | High battery instantaneous power 8 Bit                             | R   |                   |
+| 71      | Battery Instant Power 8 Bit                                        | R   |                   |
+| 72      | Low battery instantaneous power 8 Bit                              | R   |                   |
+| 78      | Battery Voltage High 8 Bit                                         | R   |                   |
+| 79      | Battery Voltage Low 4 Bit                                          | R   |                   |
+| 7A      | Battery Charge CurrentHigh 8 Bit                                   | R   |                   |
+| 7B      | Battery Charge Current Low 5 Bit                                   | R   |                   |
+| 7C      | Battery Discharge CurrentHigh 8 Bit                                | R   |                   |
+| 7D      | Battery Discharge Current Low 5 Bit                                | R   |                   |
+| 7E      | APS VoltageHigh 8 Bit                                              | R   |                   |
+| 7F      | APS Voltage Low 4 Bit                                              | R   |                   |
+
+| Address | Description                                                        | R/W | Default Value     |
+|---------|--------------------------------------------------------------------|-----|-------------------|
+| B0      | Battery Charging Coulomb Meter Data Register[31:24]                | R/W | 00H               |
+| B1      | Battery Charging Coulomb Meter Data Register[23:16]                | R/W | 00H               |
+| B2      | Battery Charging Coulomb Meter Data Register[15:8]                 | R/W | 00H               |
+| B3      | Battery Charging Coulomb Meter Data Register[7:0]                  | R/W | 00H               |
+| B4      | Battery discharge coulomb counter data register[31:24]             | R/W | 00H               |
+| B5      | Battery discharge coulomb counter data register[23:16]             | R/W | 00H               |
+| B6      | Battery discharge coulomb counter data register[15:8]              | R/W | 00H               |
+| B7      | Battery discharge coulomb counter data register[7:0]               | R/W | 00H               |
+| B8      | Coulomb control register                                           | R/W | 00H               |
+
 ## REG 06-0BH: Data buffer register 0 - 5
 Note: As long as an external power source, battery or backup battery exists, this data will always be saved and will not be affected by power on / off.
 
