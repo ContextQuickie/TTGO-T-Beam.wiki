@@ -8,7 +8,7 @@
 | 06-0B   | [Data buffer register 0 - 5][4]                                    | R/W | F0/0F/00/FF/00/00 |
 | 10      | EXTEN & DC-DC2 Switch control register                             | R/W | X5h               |
 | 12      | [DC-DC1/3 & LDO2/3 Switch control register][6]                     | R/W | XFh               |
-| 23      | DC-DC2 Voltage setting register                                    | R/W | 16H               |
+| 23      | [DC-DC2 Voltage setting register][7]                               | R/W | 16H               |
 | 25      | DC-DC2 Voltage slope parameter setting register                    | R/W | 00H               |
 | 26      | [DC-DC1 Voltage setting register][9]                               | R/W | 68H               |
 | 27      | DC-DC3 Voltage setting register                                    | R/W | 48H               |
@@ -120,5 +120,6 @@
 
 [4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-06-to-0BH:-Data-buffer-register-0-to-5
 [6]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-12H:-Power-output-control
+[7]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-23H:-DC-DC2-Output-Voltage-setting
 [9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-26H:-DC-DC1-Output-Voltage-Setting
 [11]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-28H:-LDO2-3-Output-Voltage-Setting
