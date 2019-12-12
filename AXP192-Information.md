@@ -1,5 +1,5 @@
 # Control and Operating
-## Multi-Function Pin Description)
+## Multi-Function Pin Description
 ### GPIO[4:0]
 It can be used as GPI [4:0], ADC Input (monitor external signal), LDO, PWM, etc. For details, please refer to the descriptions of registers 90H-96H.
 ### N_RSTO
