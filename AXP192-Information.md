@@ -6,6 +6,9 @@ It can be used as GPI [4:0], ADC Input (monitor external signal), LDO, PWM, etc.
 LDO1 status monitoring signal (pulled up to LDO1) or GPIO5, please refer to the description of REG9EH for usage.
 ### CHGLED
 Charge status indication, over-temperature and over-voltage alarm functions, and GPO function. Please refer to register 32H description for usage.
+### IRQ(WAKEUP)
+When AXP192 is in power-on / off mode A, this pin is used as the IRQ status indication pin. When an interrupt occurs, its output is pulled low. It is known that HOST performs interrupt processing and pulls up to the system IO power.
+When AXP192 is in power-on / off mode B, this pin is used as the WAKEUP trigger signal indication and pulled up to LDO1. Its specific function See description of power-on mode B.
 ## Timer
 The AXP192 contains an internal timer. The timer value can be changed by setting the register REG8AH Bits 6-0. Its minimum resolution is minutes. REG8AH Bit 7 is set when the timer expires.
 ## Registers
