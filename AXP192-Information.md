@@ -1,3 +1,6 @@
+# Control and Operating
+## Timer
+The AXP192 contains an internal timer. The timer value can be changed by setting the register REG8AH Bits 6-0. Its minimum resolution is minutes. REG8AH Bit 7 is set when the timer expires.
 ## Registers
 ### Group 1, power control class
 | Address | Description                                                        | R/W | Default Value     |
