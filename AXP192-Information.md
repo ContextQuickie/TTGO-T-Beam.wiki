@@ -34,7 +34,7 @@
 | 85      | GPIO [3:0] Input range setting register                            | R/W | X0H               |
 | 86      | GPIO1 ADC IRQ Rising edge threshold setting                        | R/W | FFH               |
 | 87      | GPIO1 ADC IRQ Falling edge threshold setting                       | R/W | 00H               |
-| 8A      | Timer control register                                             | R/W | 00H               |
+| 8A      | [Timer Control Register][33]                                       | R/W | 00H               |
 | 8B      | VBUS Monitor setting register                                      | R/W | 00H               |
 | 8F      | Over-temperature shutdown control register                         | R/W | 01H               |
 
@@ -124,3 +124,4 @@
 [7]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-23H:-DC-DC2-Output-Voltage-setting
 [9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-26H:-DC-DC1-Output-Voltage-Setting
 [11]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-28H:-LDO2-3-Output-Voltage-Setting
+[33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
