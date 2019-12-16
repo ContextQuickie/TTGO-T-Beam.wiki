@@ -1,4 +1,45 @@
 # Control and Operating
+When the AXP192 works, the SCK/SDA pin of the TWSI interface is pulled up to the system IO power, then the Host can access the AXP192 through this interface. The operation status of the device can be adjusted and monitored flexibly, and plenty of information can be obtained.
+
+Note: "Host" refers to the main processor of the application system.
+
+Note: The "external power supply" mentioned below includes ACIN and VBUS inputs
+
+## Power On/Off & Reset
+### Power Enable Key (PEK)
+A key can be connected between the PWRON pin of AXP192 and GND as an independent power on / off key (PEK)
+Or sleep / wake button. AXP192 can automatically recognize the "long press" and "short press" of this button and respond accordingly.
+
+### Power on Source
+1. ACIN, VBUS and battery access
+2. N_OE changes from high to low
+3. PEK
+
+### Power On — Method A
+When the SYSEN pin is connected with LDO1, the AXP192 is in power-on / off mode A.
+
+When N_OE is low, when the main power supply (ACIN or VBUS> 3.8V, the battery voltage is higher than the shutdown voltage) meets the requirements, AXP192 will automatically turn on (whether it is turned on automatically when external power is connected can be rewritten according to external needs).
+
+And when N_OE is low and in the shutdown state, the boot action needs to be completed by PEK operation
+
+With external power supply or battery, the change of N_OE from high to low will also cause AXP192 to boot.
+
+AXP192 can be powered on by PEK (press the button for more than “ONLEVEL”). In practical applications, the host's Alarm output signal can also be connected to PWRON—parallel to PEK. When the Alarm signal is active (low level), it is equivalent to pressing PEK, or AXP192 Boot.
+
+After power-on, the DC-DC and LDO will be soft-started in accordance with the set sequence. The foot turns on / off the corresponding power.
+
+### Power Off — Method A
+When the PEK "long press" time is longer than IRQLEVEL, in the PEK interrupt service routine, the Host can set the "register REG32H [7]". Write "1" to notify AXP192 to enter shutdown state. When AXP192 enters the shutdown state, it will turn off all power outputs except LDO1.
+
+The AXP192 will automatically shut down under the following conditions:
+1. the input voltage is too low, low power protection;
+2. If the load is too large, the output voltage of the power supply is too low, and the overload protection;
+3. the input voltage is too high, over-voltage protection (see the "Power Path Management" chapter for details);
+4. N_OE changes from low to high, and there is no shutdown in the set time;
+5. When PEK is greater than OFFLEVEL (default 6S), the system will automatically close other outputs except LDO1;
+
+AXP192's automatic protection mechanism can avoid irreversible damage to the power supply device when the application system is abnormal, thereby protecting the entire system.
+
 ## Multi-Function Pin Description
 ### GPIO[4:0]
 It can be used as GPI [4:0], ADC Input (monitor external signal), LDO, PWM, etc. For details, please refer to the descriptions of registers 90H-96H.
