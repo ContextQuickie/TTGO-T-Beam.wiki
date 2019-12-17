@@ -92,7 +92,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 | 27      | DC-DC3 Voltage setting register                                    | R/W | 48H               |
 | 28      | [LDO2/3 Voltage setting register][11]                              | R/W | CFH               |
 | 30      | VBUS-IPSOUT Path setting register                                  | R/W | 60H               |
-| 31      | V OFF Shutdown Voltage setting register                            | R/W | X3H               |
+| 31      | [V OFF Shutdown Voltage setting register][13]                      | R/W | X3H               |
 | 32      | [Shutdown, battery detection, CHGLED Control Register][14]         | R/W | 46H               |
 | 33      | [Charge Control register 1][15]                                    | R/W | C8H               |
 | 34      | Charge Control register 2                                          | R/W | 41H               |
@@ -202,6 +202,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 [7]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-23H:-DC-DC2-Output-Voltage-setting
 [9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-26H:-DC-DC1-Output-Voltage-Setting
 [11]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-28H:-LDO2-3-Output-Voltage-Setting
+[13]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-32H:-V-OFF-Shutdown-voltage-setting
 [14]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-32H:-Shutdown,-battery-detection,-CHGLED-Control-Register
 [15]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-33H:-Charge-Control-Register-1
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
