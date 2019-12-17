@@ -40,6 +40,30 @@ The AXP192 will automatically shut down under the following conditions:
 
 AXP192's automatic protection mechanism can avoid irreversible damage to the power supply device when the application system is abnormal, thereby protecting the entire system.
 
+### Power On — Method B
+When the SYSEN pin is not connected to LDO1, the AXP192 is in power-on / off mode B.
+
+In power-on mode B, each power output is controlled by SYSEN / PWREN. When SYSEN / PWREN is high, its corresponding power
+Source path output is on, otherwise the output will be off.
+
+The difference from method A is that when each power-on source occurs, only a low-level pulse is generated on the WAKEUP pin to notify HOST. Pull SYSEN / PWREN high.
+
+Note: This method is envisaged for processor applications with similar PXA series and power management methods.
+
+### Power Off — Method B
+As the shutdown source described in shutdown mode A, each shutdown mode will not immediately shut down the output of AXP192 directly, but in the N_LBO tube A low level signal is generated on the pin to notify the system to pull SYSEN / PWREN low to enter shutdown mode; if the system is not pulled low within 2S SYSEN / PWREN, AXP192 will automatically shut down; of course, HOST can also directly pull down SYSEN / PWREN to enter the corresponding shutdown mode.
+
+Note: Like the power-on method B, the power-off method B is also envisaged for PXA series and processor applications with similar power management methods
+
+Note: Some processors are divided into Sleep (SYSEN / PWREN all the way low, all the way high) and Deep Sleep (Deep Sleep,
+SYSEN / PWREN are both low, all outputs except LDO1 are off) Two modes.
+
+### Sleep and Wakeup
+With MannerA turned on, if the system needs to enter Sleep mode and turn off one or more of the power sources, then
+Can be controlled by REG31 [3], decide whether to trigger wakeup by PEK short press signal, let PMU restore all output power to REG31 [3]. When it is set to 1, the power of each channel is turned off according to the specified power-on sequence.
+
+The following is the control flow in Sleep and wakeup modes.
+
 ## Multi-Function Pin Description
 ### GPIO[4:0]
 It can be used as GPI [4:0], ADC Input (monitor external signal), LDO, PWM, etc. For details, please refer to the descriptions of registers 90H-96H.
