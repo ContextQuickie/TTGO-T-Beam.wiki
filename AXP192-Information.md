@@ -202,7 +202,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 [7]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-23H:-DC-DC2-Output-Voltage-setting
 [9]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-26H:-DC-DC1-Output-Voltage-Setting
 [11]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-28H:-LDO2-3-Output-Voltage-Setting
-[13]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/REG-32H:-V-OFF-Shutdown-voltage-setting
+[13]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-31H:-V-OFF-Shutdown-voltage-setting
 [14]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-32H:-Shutdown,-battery-detection,-CHGLED-Control-Register
 [15]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-33H:-Charge-Control-Register-1
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
