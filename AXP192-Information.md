@@ -223,5 +223,5 @@ Among them: ADC sampling rate refers to the setting of REG84H; current LSB is 0.
 [52]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-2
 [53]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-3
 [54]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-4
-[54]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-5
+[55]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-5
 [90]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-B8H:-Coulomb-Control-Register
