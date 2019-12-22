@@ -82,7 +82,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 |---------|--------------------------------------------------------------------|-----|-------------------|
 | 00      | [Power Status Register][1]                                         |  R  |                   |
 | 01      | [Power Mode / Charge Status Register][2]                           |  R  |                   |
-| 04      | OTG VBUS Status Register                                           |  R  |                   |
+| 04      | [OTG VBUS Status Register][3]                                      |  R  |                   |
 | 06-0B   | [Data buffer register 0 - 5][4]                                    | R/W | F0/0F/00/FF/00/00 |
 | 10      | EXTEN & DC-DC2 Switch control register                             | R/W | X5h               |
 | 12      | [DC-DC1/3 & LDO2/3 Switch control register][6]                     | R/W | XFh               |
@@ -198,6 +198,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 
 [1]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-00H:-Power-Status-Register
 [2]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-01H:-Power-Mode---Charge-Status-Register
+[3]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-04H:-OTG-VBUS-Status-Register
 [4]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-06-to-0BH:-Data-buffer-register-0-to-5
 [6]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-12H:-Power-output-control
 [7]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-23H:-DC-DC2-Output-Voltage-setting
