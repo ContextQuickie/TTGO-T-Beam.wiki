@@ -1,4 +1,4 @@
-Default Value : FFH
+Default Value : 0xFF
 
 | Bit     | Description                                                        | R/W | Default Value     |
 |---------|--------------------------------------------------------------------|-----|-------------------|
