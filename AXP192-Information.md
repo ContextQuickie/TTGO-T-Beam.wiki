@@ -134,8 +134,8 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 | 3C      | Battery discharge low temperature alarm setting register           | R/W | FCH               |
 | 3D      | Battery discharge high temperature alarm setting register          | R/W | 16H               |
 | 80      | DCDC Working mode setting register                                 | R/W | E0H               |
-| 82      | ADC Enable setting register 1                                      | R/W | 83H               |
-| 83      | ADC Enable setting register 2                                      | R/W | 80H               |
+| 82      | [ADC Enable Setting Register 1][27]                                | R/W | 83H               |
+| 83      | [ADC Enable Setting Register 2][28]                                | R/W | 80H               |
 | 84      | [ADC  Sample Rate Setting, TS Pin Control register][29]            | R/W | 32H               |
 | 85      | GPIO [3:0] Input range setting register                            | R/W | X0H               |
 | 86      | GPIO1 ADC IRQ Rising edge threshold setting                        | R/W | FFH               |
@@ -245,6 +245,8 @@ Among them: ADC sampling rate refers to the setting of REG84H; current LSB is 0.
 [14]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-32H:-Shutdown,-battery-detection,-CHGLED-Control-Register
 [15]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-33H:-Charge-Control-Register-1
 [16]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-34H:-Charge-Control-Register-2
+[27]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-82H:-ADC-Enable-Setting-Register-1
+[28]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-83H:-ADC-Enable-Setting-Register-2
 [29]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-84H:-ADC--Sample-Rate-Setting,-TS-Pin-Control-register
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
 [51]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-1
