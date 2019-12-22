@@ -95,7 +95,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 | 31      | [V OFF Shutdown Voltage setting register][13]                      | R/W | X3H               |
 | 32      | [Shutdown, battery detection, CHGLED Control Register][14]         | R/W | 46H               |
 | 33      | [Charge Control register 1][15]                                    | R/W | C8H               |
-| 34      | Charge Control register 2                                          | R/W | 41H               |
+| 34      | [Charge Control Register 2][16]                                    | R/W | 41H               |
 | 35      | Charging the backup battery Control register                       | R/W | 22H               |
 | 36      | PEK Parameter setting register                                     | R/W | 5DH               |
 | 37      | DCDC Converter operating frequency setting register                | R/W | 08H               |
@@ -216,6 +216,7 @@ Among them: ADC sampling rate refers to the setting of REG84H; current LSB is 0.
 [13]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-31H:-V-OFF-Shutdown-voltage-setting
 [14]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-32H:-Shutdown,-battery-detection,-CHGLED-Control-Register
 [15]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-33H:-Charge-Control-Register-1
+[16]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-34H:-Charge-Control-Register-2
 [29]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-84H:-ADC--Sample-Rate-Setting,-TS-Pin-Control-register
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
 [90]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-B8H:-Coulomb-Control-Register
