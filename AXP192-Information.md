@@ -143,11 +143,11 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 | 42      | [IRQ Enable Control Register 3][53]                                | R/W | 3BH               |
 | 43      | [IRQ Enable Control Register 4][54]                                | R/W | C1H               |
 | 4A      | [IRQ Enable Control Register 5][55]                                | R/W | 00H               |
-| 44      | IRQ Status Register 1                                              | R/W | 00H               |
-| 45      | IRQ Status Register 2                                              | R/W | 00H               |
-| 46      | IRQ Status Register 3                                              | R/W | 00H               |
-| 47      | IRQ Status Register 4                                              | R/W | 00H               |
-| 4D      | IRQ Status Register 5                                              | R/W | 00H               |
+| 44      | [IRQ Status Register 1][56]                                        | R/W | 00H               |
+| 45      | [IRQ Status Register 2][57]                                        | R/W | 00H               |
+| 46      | [IRQ Status Register 3][58]                                        | R/W | 00H               |
+| 47      | [IRQ Status Register 4][59]                                        | R/W | 00H               |
+| 4D      | [IRQ Status Register 5][60]                                        | R/W | 00H               |
 
 ### Group 4, ADC data class
 | Address | Description                                                        | R/W | Default Value     |
@@ -224,4 +224,9 @@ Among them: ADC sampling rate refers to the setting of REG84H; current LSB is 0.
 [53]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-42H:-IRQ-Enable-Control-Register-3
 [54]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-43H:-IRQ-Enable-Control-Register-4
 [55]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-4AH:-IRQ-Enable-Control-Register-5
+[56]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-44H:-IRQ-Status-Register-1
+[57]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-45H:-IRQ-Status-Register-2
+[58]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-46H:-IRQ-Status-Register-3
+[59]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-47H:-IRQ-Status-Register-4
+[60]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-4DH:-IRQ-Status-Register-5
 [90]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-B8H:-Coulomb-Control-Register
