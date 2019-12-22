@@ -155,7 +155,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 | 86      | GPIO1 ADC IRQ Rising edge threshold setting                        | R/W | FFH               |
 | 87      | GPIO1 ADC IRQ Falling edge threshold setting                       | R/W | 00H               |
 | 8A      | [Timer Control Register][33]                                       | R/W | 00H               |
-| 8B      | VBUS Monitor setting register                                      | R/W | 00H               |
+| 8B      | [VBUS Monitor Setting Register][34]                                | R/W | 00H               |
 | 8F      | Over-temperature shutdown control register                         | R/W | 01H               |
 
 ### Group 2, GPIO control class
@@ -263,6 +263,7 @@ Among them: ADC sampling rate refers to the setting of REG84H; current LSB is 0.
 [28]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-83H:-ADC-Enable-Setting-Register-2
 [29]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-84H:-ADC--Sample-Rate-Setting,-TS-Pin-Control-register
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
+[34]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8BH:-VBUS-Monitor-Setting-Register
 [51]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-1
 [52]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-41H:-IRQ-Enable-Control-Register-2
 [53]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-42H:-IRQ-Enable-Control-Register-3
