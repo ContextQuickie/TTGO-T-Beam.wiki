@@ -184,6 +184,10 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 | 7E      | APS VoltageHigh 8 Bit                                              | R   |                   |
 | 7F      | APS Voltage Low 4 Bit                                              | R   |                   |
 
+Note: The calculation method of battery power is
+Pbat = register value * voltage LSB * current LSB / 1000.
+Among them, the voltage LSB is 1.1mV, the current LSB is 0.5mA, and the calculation unit is mW
+
 | Address | Description                                                        | R/W | Default Value     |
 |---------|--------------------------------------------------------------------|-----|-------------------|
 | B0      | Battery Charging Coulomb Meter Data Register[31:24]                | R/W | 00H               |
