@@ -138,11 +138,11 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 ### Group 3, interrupt control
 | Address | Description                                                        | R/W | Default Value     |
 |---------|--------------------------------------------------------------------|-----|-------------------|
-| 40      | IRQ Enable Control Register 1                                      | R/W | D8H               |
-| 41      | IRQ Enable Control Register 2                                      | R/W | FFH               |
-| 42      | IRQ Enable Control Register 3                                      | R/W | 3BH               |
-| 43      | IRQ Enable Control Register 4                                      | R/W | C1H               |
-| 4A      | IRQ Enable Control Register 5                                      | R/W | 00H               |
+| 40      | [IRQ Enable Control Register 1][51]                                | R/W | D8H               |
+| 41      | [IRQ Enable Control Register 2][52]                                | R/W | FFH               |
+| 42      | [IRQ Enable Control Register 3][53]                                | R/W | 3BH               |
+| 43      | [IRQ Enable Control Register 4][54]                                | R/W | C1H               |
+| 4A      | [IRQ Enable Control Register 5][55]                                | R/W | 00H               |
 | 44      | IRQ Status Register 1                                              | R/W | 00H               |
 | 45      | IRQ Status Register 2                                              | R/W | 00H               |
 | 46      | IRQ Status Register 3                                              | R/W | 00H               |
@@ -219,4 +219,9 @@ Among them: ADC sampling rate refers to the setting of REG84H; current LSB is 0.
 [16]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-34H:-Charge-Control-Register-2
 [29]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-84H:-ADC--Sample-Rate-Setting,-TS-Pin-Control-register
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
+[51]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-1
+[52]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-2
+[53]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-3
+[54]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-4
+[54]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-40H:-IRQ-Enable-Control-Register-5
 [90]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-B8H:-Coulomb-Control-Register
