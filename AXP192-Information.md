@@ -63,6 +63,34 @@ With MannerA turned on, if the system needs to enter Sleep mode and turn off one
 Can be controlled by REG31 [3], decide whether to trigger wakeup by PEK short press signal, let PMU restore all output power to REG31 [3]. When it is set to 1, the power of each channel is turned off according to the specified power-on sequence.
 
 The following is the control flow in Sleep and wakeup modes.
+## IPS
+
+TODO
+
+## Adaptive Charger
+
+TODO
+
+## Backup Battery
+
+TODO
+
+## Multi-Power Outputs
+
+TODO
+
+## Default Voltage/Timing Setting
+
+TODO
+
+## Signal Capture
+The average battery level monitor usually estimates the battery level by measuring the battery voltage.
+In addition to measuring battery voltage, battery current and external power supply voltage and current can also be measured. At the same time, a battery charge and discharge library is integrated.
+
+The Host can more accurately calculate the battery power based on these data. In addition, the Host can also calculate the real-time power consumption of the system, rich power information such as remaining battery power, battery charging progress, remaining battery life, and remaining full time.
+
+The enable control and sampling speed of each ADC can be set through the registers REG82H, 83H, 84H. The sampling results are stored in the phase. For the corresponding registers, see the ADC data class in the register description. The GPIO [3: 0] input range can be set by register REG85H. Whether the battery current direction is charged or discharged is indicated by the register REG00H [2]
+
 
 ## Multi-Function Pin Description
 ### GPIO[4:0]
