@@ -2,11 +2,13 @@ Default Value : 0x83
 
 | Bit     | Description                                                        | R/W | Default Value     |
 |---------|--------------------------------------------------------------------|-----|-------------------|
-| 7       | ACIN Presence Indication<br>0: ACIN not present, 1: ACIN present   | R   | X                 |
-| 6       | ACIN Available Indication                                          | R   | X                 |
-| 5       | VBUS Presence Indication<br>0: VBUS not present, 1: VBUS present   | R   | X                 |
-| 4       | VBUS Available Indication                                          | R   | X                 |
-| 3       | Indicates whether VBUS is greater than VHOLD                       | R   | X                 |
-| 2       | Battery Current Direction<br>0: Discharging, 1: Charging           | R   | X                 |
-| 1       | Indicates whether ACIN and VBUS inputs are shorted on the PCB      | R   | X                 |
-| 0       | Indicates whether the start source is ACIN or VBUS                 | R   | X                 |
+| 7       | Battery voltage ADC enable                                         | R/W | 1                 |
+| 6       | Battery Current ADC enable                                         | R/W | 0                 |
+| 5       | ACIN voltage ADC enable                                            | R/W | 0                 |
+| 4       | ACIN current ADC enable                                            | R/W | 0                 |
+| 3       | VBUS voltage ADC enable                                            | R/W | 0                 |
+| 2       | VBUS current ADC enable                                            | R/W | 0                 |
+| 1       | APS voltage ADC enable                                             | R/W | 1                 |
+| 0       | TS pin ADC function enable                                         | R/W | 1                 |
+
+0: off, 1: on
