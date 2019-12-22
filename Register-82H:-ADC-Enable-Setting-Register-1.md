@@ -1,4 +1,5 @@
 Default Value : 0x83
+
 | Bit     | Description                                                        | R/W | Default Value     |
 |---------|--------------------------------------------------------------------|-----|-------------------|
 | 7       | ACIN Presence Indication<br>0: ACIN not present, 1: ACIN present   | R   | X                 |
