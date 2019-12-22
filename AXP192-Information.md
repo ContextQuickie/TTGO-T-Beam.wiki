@@ -198,7 +198,7 @@ Among them, the voltage LSB is 1.1mV, the current LSB is 0.5mA, and the calculat
 | B5      | Battery discharge coulomb counter data register[23:16]             | R/W | 00H               |
 | B6      | Battery discharge coulomb counter data register[15:8]              | R/W | 00H               |
 | B7      | Battery discharge coulomb counter data register[7:0]               | R/W | 00H               |
-| B8      | Coulomb control register                                           | R/W | 00H               |
+| B8      | [Coulomb control register][90]                                     | R/W | 00H               |
 
 [1]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-00H:-Power-Status-Register
 [2]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-01H:-Power-Mode---Charge-Status-Register
@@ -212,3 +212,4 @@ Among them, the voltage LSB is 1.1mV, the current LSB is 0.5mA, and the calculat
 [14]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-32H:-Shutdown,-battery-detection,-CHGLED-Control-Register
 [15]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-33H:-Charge-Control-Register-1
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
+[90]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-B8H:-Coulomb-Control-Register
