@@ -108,7 +108,7 @@ The AXP192 contains an internal timer. The timer value can be changed by setting
 | 80      | DCDC Working mode setting register                                 | R/W | E0H               |
 | 82      | ADC Enable setting register 1                                      | R/W | 83H               |
 | 83      | ADC Enable setting register 2                                      | R/W | 80H               |
-| 84      | ADC  Sample rate setting, TS pin Control register                  | R/W | 32H               |
+| 84      | [ADC  Sample Rate Setting, TS Pin Control register][29]            | R/W | 32H               |
 | 85      | GPIO [3:0] Input range setting register                            | R/W | X0H               |
 | 86      | GPIO1 ADC IRQ Rising edge threshold setting                        | R/W | FFH               |
 | 87      | GPIO1 ADC IRQ Falling edge threshold setting                       | R/W | 00H               |
@@ -216,5 +216,6 @@ Among them: ADC sampling rate refers to the setting of REG84H; current LSB is 0.
 [13]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-31H:-V-OFF-Shutdown-voltage-setting
 [14]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-32H:-Shutdown,-battery-detection,-CHGLED-Control-Register
 [15]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-33H:-Charge-Control-Register-1
+[29]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-84H:-ADC--Sample-Rate-Setting,-TS-Pin-Control-register
 [33]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-8AH:-Timer-Control-Register
 [90]: https://github.com/ContextQuickie/TTGO-T-Beam/wiki/Register-B8H:-Coulomb-Control-Register
