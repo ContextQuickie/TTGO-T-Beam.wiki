@@ -72,10 +72,24 @@ TODO
 TODO
 
 ## Backup Battery
+AXP192 supports the use and charging of backup batteries. When there is no main power supply (BAT / ACIN / VBUS), the LDO1 input source selects backup battery, whose output is used to maintain some circuits such as the system's real-time clock.
 
-TODO
+When the main power is available, you can charge the backup battery by setting REG35H[7], and its target voltage is 3.0V by default (can be REG35H[6: 5] setting), default charging current is 200uA (also set by REG35H [1: 0]).
 
 ## Multi-Power Outputs
+AXP192 provides a list of multiple output voltages and functions as follows:
+
+| Output Path | Type | Default Voltage | Application Examples | Drive capability |
+|-------------|------|-----------------|----------------------|------------------|
+| DCDC1       | BUCK | Settable        | 3.3V I/O             | 1200mA           |
+| DCDC2       | BUCK | Settable        | 1.25Vcore            | 1600mA           |
+| DCDC3       | BUCK | Settable        | 2.5Vddr              | 700mA            |
+| LDO1        | LDO  | Settable        | RTC                  | 30mA             |
+| LDO2        | LDO  | Settable        | Analog/FM            | 200mA            |
+| LDO3        | LDO  | Settable        | 1.8V HDMI            | 200mA            |
+| LDO<sub>IO0</sub> | LDO | Settable   | Vmic                 | 50mA             |
+
+The AXP192 includes three synchronous step-down DC-DCs, four LDOs, and various startup sequences and control methods. DC-DC operating frequency is silent. It is believed that 1.5MHz can be adjusted by setting registers, and small inductors and capacitors can be used in the periphery. 3 DC-DC can be set into PWM mode or automatic mode (automatically switched by the AXP192 according to the size of the load), see "Register REG80H".
 
 TODO
 
